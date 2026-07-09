@@ -1,0 +1,45 @@
+.jobs-page { max-width: 960px; margin: 0 auto; }
+.jobs-header { margin-bottom: 32px; }
+.jobs-title { font-size: 1.75rem; font-weight: 700; margin-bottom: 4px; }
+.jobs-subtitle { color: var(--text-secondary); font-size: 0.9375rem; }
+.jobs-search-bar { display: flex; gap: 12px; margin-bottom: 24px; }
+.jobs-search-field { flex: 1; display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius-lg); color: var(--text-muted); }
+.jobs-search-field input { flex: 1; border: none; background: transparent; font-size: 0.9375rem; color: var(--text); }
+.jobs-search-field input::placeholder { color: var(--text-muted); }
+.jobs-search-field:focus-within { border-color: var(--primary); }
+.jobs-filter-toggle { display: flex; align-items: center; gap: 8px; padding: 12px 20px; background: var(--surface); border: 1.5px solid var(--border); border-radius: var(--radius-lg); font-size: 0.9375rem; font-weight: 500; color: var(--text-secondary); transition: all var(--transition); white-space: nowrap; }
+.jobs-filter-toggle:hover, .jobs-filter-toggle.active { border-color: var(--primary); color: var(--primary); background: var(--primary-subtle); }
+.jobs-filters { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; margin-bottom: 24px; }
+.jobs-filters-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.filter-group { display: flex; flex-direction: column; gap: 6px; }
+.filter-group label { font-size: 0.8125rem; font-weight: 500; color: var(--text-secondary); }
+.filter-group select, .filter-input-wrapper { width: 100%; padding: 10px 14px; font-size: 0.875rem; border: 1.5px solid var(--border); border-radius: var(--radius-md); background: var(--surface); color: var(--text); transition: border-color var(--transition); }
+.filter-group select:focus, .filter-input-wrapper:focus-within { border-color: var(--primary); }
+.filter-input-wrapper { display: flex; align-items: center; gap: 8px; color: var(--text-muted); }
+.filter-input-wrapper input { flex: 1; border: none; background: transparent; font-size: 0.875rem; color: var(--text); padding: 0; }
+.jobs-clear-filters { display: flex; align-items: center; gap: 6px; margin-top: 16px; padding: 6px 14px; background: var(--error-light); color: var(--error); border-radius: var(--radius-full); font-size: 0.8125rem; font-weight: 500; transition: opacity var(--transition); }
+.jobs-clear-filters:hover { opacity: 0.8; }
+.jobs-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.job-card { display: flex; flex-direction: column; gap: 14px; padding: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); transition: all var(--transition); }
+.job-card:hover { border-color: var(--primary); box-shadow: var(--shadow-md); }
+.job-card-top { display: flex; align-items: flex-start; justify-content: space-between; }
+.job-card-header { display: flex; align-items: center; gap: 14px; }
+.job-card-logo { width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--border-light); display: flex; align-items: center; justify-content: center; color: var(--text-muted); overflow: hidden; flex-shrink: 0; }
+.job-card-logo img { width: 100%; height: 100%; object-fit: cover; }
+.job-card-title { font-size: 1rem; font-weight: 600; }
+.job-card-company { font-size: 0.875rem; color: var(--text-secondary); margin-top: 2px; }
+.job-card-bookmark { padding: 8px; border-radius: var(--radius-md); color: var(--text-muted); transition: all var(--transition); }
+.job-card-bookmark:hover { color: var(--primary); background: var(--primary-subtle); }
+.job-card-bookmark.bookmarked { color: var(--primary); }
+.job-card-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 0.8125rem; color: var(--text-secondary); }
+.job-card-meta span { display: flex; align-items: center; gap: 4px; }
+.job-card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.job-card-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; border-top: 1px solid var(--border-light); font-size: 0.8125rem; color: var(--text-muted); }
+
+@media (max-width: 768px) {
+  .jobs-filters-grid { grid-template-columns: 1fr 1fr; }
+  .jobs-search-bar { flex-direction: column; }
+}
+@media (max-width: 480px) {
+  .jobs-filters-grid { grid-template-columns: 1fr; }
+}

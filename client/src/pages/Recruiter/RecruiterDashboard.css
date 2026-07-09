@@ -1,0 +1,16 @@
+.recruiter-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 32px; }
+.recruiter-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px; }
+.chart-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; }
+.chart-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 20px; }
+.recruiter-jobs-section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; }
+.recruiter-jobs-section h2 { font-size: 1.125rem; font-weight: 600; margin-bottom: 20px; }
+.recruiter-jobs-list { display: flex; flex-direction: column; }
+.recruiter-job-item { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; border-bottom: 1px solid var(--border-light); }
+.recruiter-job-item:last-child { border-bottom: none; }
+.recruiter-job-info h3 { font-weight: 600; margin-bottom: 4px; }
+.recruiter-job-info p { font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 8px; }
+.recruiter-job-meta { display: flex; align-items: center; gap: 16px; font-size: 0.8125rem; color: var(--text-muted); }
+.recruiter-job-actions { display: flex; align-items: center; gap: 8px; }
+
+@media (max-width: 1024px) { .recruiter-charts { grid-template-columns: 1fr; } }
+@media (max-width: 768px) { .recruiter-stats { grid-template-columns: 1fr; } .recruiter-job-item { flex-direction: column; align-items: flex-start; gap: 12px; } }

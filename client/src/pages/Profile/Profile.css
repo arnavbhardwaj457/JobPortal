@@ -1,0 +1,40 @@
+.profile-layout { display: grid; grid-template-columns: 320px 1fr; gap: 32px; align-items: start; }
+.profile-avatar-card, .profile-resume-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; text-align: center; margin-bottom: 20px; }
+.profile-avatar-wrapper { position: relative; display: inline-block; margin-bottom: 16px; }
+.profile-avatar-upload { position: absolute; bottom: 0; right: 0; width: 32px; height: 32px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background var(--transition); }
+.profile-avatar-upload:hover { background: var(--primary-hover); }
+.profile-name { font-size: 1.25rem; font-weight: 600; }
+.profile-email { font-size: 0.875rem; color: var(--text-secondary); margin-top: 2px; }
+.profile-role { display: inline-block; margin-top: 8px; padding: 4px 12px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 500; text-transform: capitalize; }
+.profile-completion { margin-top: 24px; text-align: left; }
+.profile-completion-header { display: flex; justify-content: space-between; font-size: 0.8125rem; margin-bottom: 8px; }
+.profile-completion-percent { font-weight: 600; color: var(--primary); }
+.profile-completion-bar { height: 8px; background: var(--border-light); border-radius: var(--radius-full); overflow: hidden; }
+.profile-completion-fill { height: 100%; background: linear-gradient(90deg, var(--primary), #7C3AED); border-radius: var(--radius-full); transition: width 0.5s ease; }
+.profile-resume-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: 16px; }
+.profile-resume-info { display: flex; flex-direction: column; gap: 12px; }
+.profile-resume-link { color: var(--primary); font-weight: 500; font-size: 0.9375rem; }
+.profile-resume-upload { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 32px; border: 2px dashed var(--border); border-radius: var(--radius-lg); color: var(--text-muted); cursor: pointer; transition: all var(--transition); }
+.profile-resume-upload:hover { border-color: var(--primary); color: var(--primary); }
+.profile-resume-upload span { font-size: 0.8125rem; }
+.profile-main { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; }
+.profile-section { margin-bottom: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--border-light); }
+.profile-section:last-of-type { border-bottom: none; }
+.profile-section-title { font-size: 1.125rem; font-weight: 600; margin-bottom: 20px; }
+.profile-section-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.profile-section-header .profile-section-title { margin-bottom: 0; }
+.profile-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.profile-bio { margin-top: 16px; }
+.profile-skill-input { display: flex; gap: 8px; margin-bottom: 16px; }
+.profile-skill-input input { flex: 1; padding: 10px 16px; border: 1.5px solid var(--border); border-radius: var(--radius-lg); font-size: 0.9375rem; background: var(--surface); color: var(--text); }
+.profile-skill-input input:focus { border-color: var(--primary); }
+.profile-skills-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.profile-skill-tag { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; background: var(--primary-light); color: var(--primary); border-radius: var(--radius-full); font-size: 0.8125rem; font-weight: 500; }
+.profile-skill-tag button { display: flex; color: var(--primary); opacity: 0.6; }
+.profile-skill-tag button:hover { opacity: 1; }
+.profile-entry { padding: 20px; border: 1px solid var(--border-light); border-radius: var(--radius-md); margin-bottom: 16px; }
+.profile-remove-btn { display: flex; align-items: center; gap: 6px; padding: 6px 12px; color: var(--error); font-size: 0.8125rem; border-radius: var(--radius-md); transition: background var(--transition); }
+.profile-remove-btn:hover { background: var(--error-light); }
+
+@media (max-width: 1024px) { .profile-layout { grid-template-columns: 1fr; } }
+@media (max-width: 768px) { .profile-form-grid { grid-template-columns: 1fr; } .profile-main { padding: 20px; } }

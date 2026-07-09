@@ -1,0 +1,15 @@
+.post-job-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; }
+.post-job-section-title { font-size: 1.125rem; font-weight: 600; margin-bottom: 20px; }
+.post-job-form { display: flex; flex-direction: column; gap: 20px; }
+.post-job-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.post-job-tags-section { display: flex; flex-direction: column; gap: 10px; }
+.post-job-tag-input { display: flex; gap: 8px; }
+.post-job-tag-input input { flex: 1; padding: 10px 16px; border: 1.5px solid var(--border); border-radius: var(--radius-lg); font-size: 0.9375rem; background: var(--surface); color: var(--text); }
+.post-job-tag-input input:focus { border-color: var(--primary); }
+.post-job-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.post-job-reqs { display: flex; flex-direction: column; gap: 8px; }
+.post-job-req-item { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: var(--border-light); border-radius: var(--radius-md); font-size: 0.875rem; }
+.post-job-req-item button { color: var(--text-muted); transition: color var(--transition); }
+.post-job-req-item button:hover { color: var(--error); }
+
+@media (max-width: 768px) { .post-job-row { grid-template-columns: 1fr; } .post-job-card { padding: 20px; } }
