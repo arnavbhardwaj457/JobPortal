@@ -13,7 +13,7 @@ import {
   Moon,
   ChevronDown,
 } from "lucide-react";
-import { logout } from "../../../redux/slices/authSlice";
+import { logoutUser } from "../../../redux/slices/authSlice";
 import { toggleTheme, closeMobileMenu, toggleMobileMenu } from "../../../redux/slices/uiSlice";
 import useAuth from "../../../hooks/useAuth";
 import Avatar from "../../common/Avatar/Avatar";
@@ -38,7 +38,7 @@ const Navbar = () => {
   }, []);
 
   const handleLogout = () => {
-    dispatch(logout());
+    dispatch(logoutUser());
     setDropdownOpen(false);
     dispatch(closeMobileMenu());
     navigate("/");
